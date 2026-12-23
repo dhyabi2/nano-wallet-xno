@@ -1,5 +1,7 @@
 # nano-wallet — a Nano (XNO) wallet as one install
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dhyabi2-nano-wallet-xno-eaa225c5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dhyabi2-nano-wallet-xno-eaa225c5)
+
 Receive Nano (XNO) payments as an agent, or pay x402 sellers that price in XNO under a hard cap. Python stdlib only.
 
 No dependencies, no account, and a profile your operator can verify:
